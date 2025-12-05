@@ -1,0 +1,2 @@
+export function saveToStorage(key, data){ try{ localStorage.setItem(key, JSON.stringify(data)); }catch(e){ console.error('Save error',e);} }
+export function loadFromStorage(key){ try{ const v = localStorage.getItem(key); return v ? JSON.parse(v) : null; }catch(e){ console.error('Load error',e); return null;} }

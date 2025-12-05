@@ -1,0 +1,1 @@
+export function currency(v){ return typeof v === 'number' ? v.toFixed(2).replace('.',',') : v; } export function nowDate(){ return new Date().toISOString().substring(0,10);}
